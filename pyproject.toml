@@ -1,0 +1,20 @@
+[build-system]
+requires = [
+    "setuptools>=80",
+    "setuptools-scm[simple]>=9.2",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m1n1-proxyclient"
+dynamic = ["version"]
+dependencies = [
+    "asn1",
+    "enum-compat",
+    "construct",
+    "pyserial",
+    ]
+
+[tool.setuptools]
+packages = ["m1n1"]
+package-dir = {"" = "proxyclient"}
